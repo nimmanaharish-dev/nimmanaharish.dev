@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Harish Krishna | Front-End Developer</title>
+  <meta name="description" content="Front-End Developer portfolio showcasing HTML, CSS, JavaScript, React projects." />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a class="logo" href="#">HK</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certs">Certifications</a></li>
+        <li><a href="#contact" class="btn">Contact</a></li>
+      </ul>
+    </nav>
+    <section class="hero">
+      <h1>Hi, I'm <span class="accent">Nimmana Harish Krishna</span></h1>
+      <p class="subtitle">Front‑End Developer — HTML, CSS, JavaScript, React</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="https://github.com/nimmanaharish-dev" class="btn outline" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <h2>About</h2>
+      <p>
+        Front‑End developer based in Hyderabad, India. I build responsive, accessible web experiences
+        with a focus on performance and clean UI/UX. Transitioning from operations and procurement,
+        I bring process discipline and attention to detail to engineering work.
+      </p>
+      <ul class="meta">
+        <li><strong>Email:</strong> <a href="mailto:nimmanaharish12@gmail.com">nimmanaharish12@gmail.com</a></li>
+        <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/harish-krishna-nimmana" target="_blank" rel="noopener">harish-krishna-nimmana</a></li>
+        <li><strong>Location:</strong> Hyderabad, India</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="chips">
+        <span class="chip">HTML</span>
+        <span class="chip">CSS</span>
+        <span class="chip">JavaScript</span>
+        <span class="chip">React</span>
+        <span class="chip">Redux</span>
+        <span class="chip">Bootstrap</span>
+        <span class="chip">UI/UX</span>
+        <span class="chip">Git & GitHub</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Portfolio Website</h3>
+          <p>Responsive personal site built with HTML, CSS, and JavaScript.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#" target="_blank" rel="noopener">Live Demo</a>
+            <a class="btn small outline" href="https://github.com/nimmanaharish-dev/portfolio-site" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>JavaScript Calculator</h3>
+          <p>Functional calculator demonstrating DOM events and state.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#" target="_blank" rel="noopener">Live Demo</a>
+            <a class="btn small outline" href="https://github.com/nimmanaharish-dev/js-calculator" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <h3>React To‑Do App</h3>
+          <p>Task manager using React hooks with localStorage persistence.</p>
+          <div class="card-actions">
+            <a class="btn small" href="#" target="_blank" rel="noopener">Live Demo</a>
+            <a class="btn small outline" href="https://github.com/nimmanaharish-dev/react-todo" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="certs" class="section">
+      <h2>Certifications</h2>
+      <ul class="list">
+        <li><strong>Simplilearn SkillUp:</strong> Front‑End Development</li>
+        <li><strong>freeCodeCamp:</strong> Responsive Web Design (in progress)</li>
+        <li><strong>freeCodeCamp:</strong> JavaScript Algorithms & Data Structures (planned)</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-row">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+        </div>
+        <button class="btn primary" type="submit">Send</button>
+        <p class="form-note">This demo uses a simple alert. Replace with your email service later.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Nimmana Harish Krishna • Built with HTML, CSS, JavaScript</p>
+    <div class="socials">
+      <a href="https://github.com/nimmanaharish-dev" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/harish-krishna-nimmana" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="mailto:nimmanaharish12@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
